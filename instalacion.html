@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instalación - Instala Windows Fácil</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <!-- HEADER CON NAVEGACIÓN -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">💻</span>
+                    <span class="logo-text">Instala Windows Fácil</span>
+                </a>
+                
+                <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menú">
+                <label for="menu-toggle" class="menu-button" aria-label="Botón menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Inicio</a>
+                    <a href="requisitos.html" class="nav-link">Requisitos</a>
+                    <a href="usb-booteable.html" class="nav-link">USB Booteable</a>
+                    <a href="instalacion.html" class="nav-link">Instalación</a>
+                    <a href="post-instalacion.html" class="nav-link">Drivers</a>
+                    <a href="faq.html" class="nav-link">Preguntas</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- BREADCRUMB -->
+    <nav class="breadcrumb" style="padding: var(--space-lg) 0; background-color: var(--color-neutral-light);">
+        <div class="container">
+            <a href="index.html">Inicio</a> / <a href="usb-booteable.html">USB Booteable</a> / <span>Instalación</span>
+        </div>
+    </nav>
+
+    <!-- SECCIÓN PRINCIPAL -->
+    <section class="section">
+        <div class="container">
+            <!-- Added progress bar showing step 2 of 3 -->
+            <div class="progress-label">
+                <span>Progreso de instalación</span>
+                <span>Paso 2/3</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 66.66%"></div>
+            </div>
+
+            <h1 class="section-title">Paso 2: Instalación paso a paso</h1>
+            <p style="text-align: center; color: var(--color-text-light); font-size: var(--font-size-lg); margin-bottom: var(--space-2xl); max-width: 700px; margin-left: auto; margin-right: auto;">Sigue estos 10 pasos para instalar Windows correctamente en tu PC.</p>
+            
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Conectá el USB y reiniciá</h3>
+                        <p>Conectá el USB booteable al PC. Apagá la computadora y volvé a prenderla (reiniciá si ya estaba prendida). Es importante que el USB esté conectado <strong>antes</strong> de prender.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Entrá al menú de boot</h3>
+                        <p>Cuando prendas la PC, verás una pantalla negra. Presioná la tecla de boot (generalmente <strong>F2, F12, DEL o ESC</strong>, depende del fabricante). Buscá "Boot Menu" o "Boot Options".</p>
+                        <p class="hint">📌 Si no sabés cuál es, revisá el manual de tu PC o buscá en Google "[Marca de tu PC] boot menu"</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Seleccioná el USB</h3>
+                        <p>En el menú de boot, elegí tu USB (debería decir algo como "USB Device" o el nombre del pendrive). Presioná Enter.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Arranca Windows Setup</h3>
+                        <p>Aparecerá "Press any key to boot from CD or DVD". Presioná cualquier tecla rápidamente. Esperá mientras carga Windows Setup (esto puede tardar 30 segundos).</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>Elegí idioma y zona horaria</h3>
+                        <p>Seleccioná "Español (Argentina)" y tu zona horaria. Hacé clic en "Siguiente".</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">6</div>
+                    <div class="step-content">
+                        <h3>Ingresá la clave de Windows</h3>
+                        <p>Si tenés una licencia, escribí la clave de 25 caracteres. Si no tenés, podés hacer clic en "No tengo una clave de producto" (se instalará con marcas de agua, pero funcionará).</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">7</div>
+                    <div class="step-content">
+                        <h3>Aceptá los términos</h3>
+                        <p>Leé los términos de licencia (o simplemente hacé clic en aceptar 😅). Hacé clic en "Siguiente".</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">8</div>
+                    <div class="step-content">
+                        <h3>Elegí dónde instalar</h3>
+                        <p>Aquí es importante: vas a ver los discos de tu PC. <strong>Seleccioná donde querés instalar Windows</strong> (generalmente el disco C: o el primero). Si querés instalar en el disco entero, formatealo primero haciendo clic derecho → Formato.</p>
+                        <div class="warning-box">
+                            ⚠️ <strong>Advertencia:</strong> Si formateás un disco, <strong>se pierden todos los datos</strong>. Asegurate de tener copia de seguridad.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">9</div>
+                    <div class="step-content">
+                        <h3>Comenzá la instalación</h3>
+                        <p>Hacé clic en "Siguiente" (o "Install"). Windows comenzará a instalarse. <strong>¡No apagues ni reinicies la PC!</strong> Esto puede tardar 15-30 minutos.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">10</div>
+                    <div class="step-content">
+                        <h3>Configura tu cuenta</h3>
+                        <p>Una vez terminada la instalación, creá tu cuenta de usuario. Podés usar una cuenta Microsoft (recomendado) o una cuenta local. Elegí una contraseña segura.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="advice-box">
+                <h3>🎯 Cosas importantes durante la instalación:</h3>
+                <ul>
+                    <li><strong>No interrumpas:</strong> Dejá que termine todo el proceso sin apagar la PC.</li>
+                    <li><strong>Paciencia:</strong> Especialmente cuando dice "Completando instalación", puede parecer que se quedó pero sigue trabajando.</li>
+                    <li><strong>Quita el USB después:</strong> Cuando se reinicie, sacá el USB antes de que arranque de nuevo (o te llevará al setup nuevamente).</li>
+                </ul>
+            </div>
+
+            <!-- Added video tutorial section for installation steps -->
+            <div class="video-section">
+                <h3>📹 Tutoriales en video</h3>
+                <p style="color: var(--color-text); margin-bottom: var(--space-lg); font-weight: 500;">Si necesitás ayuda visual, aquí hay tutoriales que te guiarán paso a paso.</p>
+                <div class="video-grid">
+                    <div class="video-card">
+                        <!-- added image placeholder area for video thumbnail -->
+                        <div class="video-thumbnail">
+                            <img src="/imagen/usbboot.png" alt="Tutorial: Crear USB booteable con Rufus" class="video-thumbnail-image">
+                        </div>
+                        <div class="video-card-content">
+                            <h4>Cómo crear USB booteable con Rufus</h4>
+                            <p>Tutorial completo sobre cómo crear un USB booteable usando Rufus en Windows.</p>
+                            <a href="https://www.youtube.com/results?search_query=crear+usb+booteable+rufus+windows+11" target="_blank">Ver en YouTube →</a>
+                        </div>
+                    </div>
+                    <div class="video-card">
+                        <!-- added image placeholder area for video thumbnail -->
+                        <div class="video-thumbnail">
+                            <img src="/imagen/instalacion.png" alt="Tutorial: Instalar Windows 11 desde USB" class="video-thumbnail-image">
+                        </div>
+                        <div class="video-card-content">
+                            <h4>Instalar Windows 11 desde USB</h4>
+                            <p>Guía paso a paso para instalar Windows 11 desde USB booteable en tu computadora.</p>
+                            <a href="https://www.youtube.com/results?search_query=instalar+windows+11+paso+a+paso" target="_blank">Ver en YouTube →</a>
+                        </div>
+                    </div>
+                    <div class="video-card">
+                        <!-- added image placeholder area for video thumbnail -->
+                        <div class="video-thumbnail">
+                            <img src="/imagen/bios.png" alt="Tutorial: Acceder al menú de boot" class="video-thumbnail-image">
+                        </div>
+                        <div class="video-card-content">
+                            <h4>Acceder al menú de boot (F12, F2, DEL)</h4>
+                            <p>Tutorial sobre cómo entrar al menú de boot según la marca de tu PC (Dell, HP, Lenovo, Asus).</p>
+                            <a href="https://www.youtube.com/results?search_query=boot+menu+windows+f12+f2+del" target="_blank">Ver en YouTube →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRÓXIMOS PASOS -->
+    <section class="section section-alt">
+        <div class="container">
+            <div style="text-align: center;">
+                <h2 class="section-title">¡Instalación completada!</h2>
+                <p style="color: var(--color-text-light); margin-bottom: var(--space-xl); font-size: var(--font-size-lg);">Ahora necesitás configurar drivers y actualizaciones.</p>
+                <a href="post-instalacion.html" class="btn btn-primary" style="font-size: var(--font-size-lg); padding: var(--space-lg) var(--space-2xl);">Siguiente: Post-Instalación →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Acceso rápido</h4>
+                    <ul>
+                        <li><a href="requisitos.html">Requisitos</a></li>
+                        <li><a href="usb-booteable.html">USB Booteable</a></li>
+                        <li><a href="instalacion.html">Instalación</a></li>
+                        <li><a href="post-instalacion.html">Post-Instalación</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Recursos oficiales</h4>
+                    <ul>
+                        <li><a href="https://www.microsoft.com/es-ar/software-download/windows11" target="_blank">Descargar Windows</a></li>
+                        <li><a href="https://rufus.ie" target="_blank">Rufus - Crear USB</a></li>
+                        <li><a href="https://support.microsoft.com" target="_blank">Soporte Microsoft</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>⚠️ Advertencia de seguridad</h4>
+                    <p><strong>NUNCA compartas ni uses claves de Windows pirata.</strong> Descargate siempre desde sitios oficiales.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Instala Windows Fácil. Todos los derechos reservados. | Windows es marca de Microsoft.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('menu-toggle').checked = false;
+            });
+        });
+    </script>
+</body>
+</html>

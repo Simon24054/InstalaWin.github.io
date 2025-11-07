@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Requisitos - Instala Windows Fácil</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <!-- HEADER CON NAVEGACIÓN -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">💻</span>
+                    <span class="logo-text">Instala Windows Fácil</span>
+                </a>
+                
+                <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menú">
+                <label for="menu-toggle" class="menu-button" aria-label="Botón menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Inicio</a>
+                    <a href="requisitos.html" class="nav-link">Requisitos</a>
+                    <a href="usb-booteable.html" class="nav-link">USB Booteable</a>
+                    <a href="instalacion.html" class="nav-link">Instalación</a>
+                    <a href="post-instalacion.html" class="nav-link">Drivers</a>
+                    <a href="faq.html" class="nav-link">Preguntas</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- BREADCRUMB -->
+    <nav class="breadcrumb" style="padding: var(--space-lg) 0; background-color: var(--color-neutral-light);">
+        <div class="container">
+            <a href="index.html">Inicio</a> / <span>Requisitos</span>
+        </div>
+    </nav>
+
+    <!-- SECCIÓN PRINCIPAL -->
+    <section class="section">
+        <div class="container">
+            <!-- Added progress bar showing step 1 of 3 -->
+            <div class="progress-label">
+                <span>Progreso de instalación</span>
+                <span>Paso 1/3</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 33.33%"></div>
+            </div>
+
+            <h1 class="section-title">Qué necesitás antes de empezar</h1>
+            <p style="text-align: center; color: var(--color-text-light); font-size: var(--font-size-lg); margin-bottom: var(--space-2xl); max-width: 700px; margin-left: auto; margin-right: auto;">Antes de instalar Windows, asegurate de tener estos elementos listos. Sin ellos, no podrás continuar.</p>
+            
+            <div class="requirements-grid">
+                <div class="requirement-card">
+                    <div class="requirement-icon">💾</div>
+                    <h3>USB 8GB o más</h3>
+                    <p>Un pendrive vacío donde grabaremos Windows. Hacé un backup si tiene datos importantes.</p>
+                </div>
+                <div class="requirement-card">
+                    <div class="requirement-icon">📥</div>
+                    <h3>ISO de Windows</h3>
+                    <p>Descargá el archivo de instalación desde el sitio oficial de Microsoft (Windows 11 recomendado).</p>
+                </div>
+                <div class="requirement-card">
+                    <div class="requirement-icon">🔌</div>
+                    <h3>Puerto USB disponible</h3>
+                    <p>Una conexión USB donde conectar el pendrive durante la instalación.</p>
+                </div>
+                <div class="requirement-card">
+                    <div class="requirement-icon">🛡️</div>
+                    <h3>Copia de seguridad</h3>
+                    <p>Hacé backup de tus archivos importantes antes de empezar. ¡Es crucial!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REQUISITOS DEL SISTEMA -->
+    <section class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Requisitos del sistema (Hardware)</h2>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="advice-box">
+                    <h3>✓ Mínimo para Windows 11:</h3>
+                    <ul>
+                        <li><strong>Procesador:</strong> 1 GHz o más, 2 núcleos</li>
+                        <li><strong>RAM:</strong> 4 GB (8 GB recomendado)</li>
+                        <li><strong>Almacenamiento:</strong> 64 GB disponibles</li>
+                        <li><strong>TPM:</strong> Versión 2.0 (la mayoría de PCs lo tienen)</li>
+                        <li><strong>Pantalla:</strong> 9 pulgadas mínimo, resolución 720p</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Added interactive quiz about system requirements -->
+            <div class="quiz-section" style="max-width: 800px; margin: var(--space-2xl) auto 0;">
+                <h3>🎯 Quiz: Verifica tus conocimientos</h3>
+                <p style="color: var(--color-text-light); margin-bottom: var(--space-lg);">Responde estas preguntas para asegurarte de que estás listo para instalar Windows.</p>
+
+                <div class="quiz-question">
+                    <h4>¿Cuál es el mínimo de RAM recomendado para Windows 11?</h4>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q1" value="incorrect">
+                            <label>2 GB</label>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q1" value="correct">
+                            <label>8 GB</label>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q1" value="incorrect">
+                            <label>1 GB</label>
+                        </label>
+                    </div>
+                    <div class="quiz-result" id="result-q1"></div>
+                </div>
+
+                <div class="quiz-question">
+                    <h4>¿Cuánto espacio debe tener el USB booteable?</h4>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q2" value="incorrect">
+                            <label>4 GB</label>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q2" value="correct">
+                            <label>8 GB o más</label>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q2" value="incorrect">
+                            <label>2 GB</label>
+                        </label>
+                    </div>
+                    <div class="quiz-result" id="result-q2"></div>
+                </div>
+
+                <div class="quiz-question">
+                    <h4>¿Qué es lo más importante antes de formatear un disco?</h4>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q3" value="incorrect">
+                            <label>Reiniciar la PC</label>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q3" value="correct">
+                            <label>Hacer un backup de los datos</label>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q3" value="incorrect">
+                            <label>Descargar Rufus</label>
+                        </label>
+                    </div>
+                    <div class="quiz-result" id="result-q3"></div>
+                </div>
+
+                <button class="btn btn-primary" onclick="checkQuiz()" style="width: 100%; margin-top: var(--space-lg);">Verificar respuestas</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRÓXIMOS PASOS -->
+    <section class="section">
+        <div class="container">
+            <div style="text-align: center;">
+                <h2 class="section-title">¿Ya tenés todo listo?</h2>
+                <p style="color: var(--color-text-light); margin-bottom: var(--space-xl); font-size: var(--font-size-lg);">Continuemos con el siguiente paso.</p>
+                <a href="usb-booteable.html" class="btn btn-primary" style="font-size: var(--font-size-lg); padding: var(--space-lg) var(--space-2xl);">Siguiente: Crear USB Booteable →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Acceso rápido</h4>
+                     <ul>
+                        <li><a href="requisitos.html">Requisitos</a></li>
+                        <li><a href="usb-booteable.html">USB Booteable</a></li>
+                        <li><a href="instalacion.html">Instalación</a></li>
+                        <li><a href="post-instalacion.html">Post-Instalación</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Recursos oficiales</h4>
+                    <ul>
+                        <li><a href="https://www.microsoft.com/es-ar/software-download/windows11" target="_blank">Descargar Windows</a></li>
+                        <li><a href="https://rufus.ie" target="_blank">Rufus - Crear USB</a></li>
+                        <li><a href="https://support.microsoft.com" target="_blank">Soporte Microsoft</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>⚠️ Advertencia de seguridad</h4>
+                    <p><strong>NUNCA compartas ni uses claves de Windows pirata.</strong> Descargate siempre desde sitios oficiales.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Instala Windows Fácil. Todos los derechos reservados. | Windows es marca de Microsoft.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('menu-toggle').checked = false;
+            });
+        });
+
+        function checkQuiz() {
+            const q1 = document.querySelector('input[name="q1"]:checked');
+            const q2 = document.querySelector('input[name="q2"]:checked');
+            const q3 = document.querySelector('input[name="q3"]:checked');
+
+            checkAnswer('q1', q1);
+            checkAnswer('q2', q2);
+            checkAnswer('q3', q3);
+        }
+
+        function checkAnswer(questionName, input) {
+            const resultEl = document.getElementById(`result-${questionName}`);
+            if (!input) {
+                resultEl.textContent = '⚠️ Selecciona una respuesta';
+                resultEl.className = 'quiz-result incorrect';
+                resultEl.style.display = 'block';
+                return;
+            }
+
+            if (input.value === 'correct') {
+                resultEl.textContent = '✓ ¡Correcto! Bien hecho';
+                resultEl.className = 'quiz-result correct';
+            } else {
+                resultEl.textContent = '✗ Incorrecto. Revisa los requisitos arriba.';
+                resultEl.className = 'quiz-result incorrect';
+            }
+            resultEl.style.display = 'block';
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instala Windows Fácil - Guía para Estudiantes</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <!-- HEADER CON NAVEGACIÓN -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">💻</span>
+                    <span class="logo-text">Instala Windows Fácil</span>
+                </a>
+                
+                <!-- Menú hamburguesa para móvil -->
+                <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menú">
+                <label for="menu-toggle" class="menu-button" aria-label="Botón menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Inicio</a>
+                    <a href="requisitos.html" class="nav-link">Requisitos</a>
+                    <a href="usb-booteable.html" class="nav-link">USB Booteable</a>
+                    <a href="instalacion.html" class="nav-link">Instalación</a>
+                    <a href="post-instalacion.html" class="nav-link">Drivers</a>
+                    <a href="faq.html" class="nav-link">Preguntas</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Instala Windows como un Pro</h1>
+                <p class="hero-subtitle">Una guía paso a paso para estudiantes. ¡Fácil, seguro y confiable!</p>
+                <a href="requisitos.html" class="btn btn-primary">Comenzar la guía</a>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-icon">🖥️</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE BIENVENIDA -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">¿Qué vas a aprender?</h2>
+            <div class="requirements-grid">
+                <div class="requirement-card">
+                    <div class="requirement-icon">📋</div>
+                    <h3>Requisitos</h3>
+                    <p>Qué necesitás antes de empezar la instalación.</p>
+                    <a href="requisitos.html" class="btn btn-primary" style="margin-top: var(--space-lg); width: 100%;">Ver requisitos</a>
+                </div>
+                <div class="requirement-card">
+                    <div class="requirement-icon">💾</div>
+                    <h3>Crear USB Booteable</h3>
+                    <p>Aprende a crear un USB de instalación en 5 pasos.</p>
+                    <a href="usb-booteable.html" class="btn btn-primary" style="margin-top: var(--space-lg); width: 100%;">Crear USB</a>
+                </div>
+                <div class="requirement-card">
+                    <div class="requirement-icon">⚙️</div>
+                    <h3>Instalar Windows</h3>
+                    <p>Guía detallada con 10 pasos para instalar correctamente.</p>
+                    <a href="instalacion.html" class="btn btn-primary" style="margin-top: var(--space-lg); width: 100%;">Ver instalación</a>
+                </div>
+                <div class="requirement-card">
+                    <div class="requirement-icon">🔄</div>
+                    <h3>Post-Instalación</h3>
+                    <p>Configura drivers, actualizaciones y antivirus.</p>
+                    <a href="post-instalacion.html" class="btn btn-primary" style="margin-top: var(--space-lg); width: 100%;">Ver post-instalación</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE BIENVENIDA CON CONSEJO -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="advice-box" style="max-width: 800px; margin: 0 auto;">
+                <h3>💡 ¿Por dónde empiezo?</h3>
+                <p style="margin-bottom: var(--space-md); color: var(--color-text); font-weight: 500;">Recomendamos seguir estos pasos en orden:</p>
+                <ol style="list-style-position: inside; color: var(--color-text); font-weight: 500; line-height: 2;">
+                    <li>Lee los <strong>Requisitos</strong> para saber qué necesitás</li>
+                    <li>Crea el <strong>USB Booteable</strong> con la herramienta Rufus</li>
+                    <li>Ejecuta la <strong>Instalación</strong> paso a paso</li>
+                    <li>Realiza la <strong>Post-Instalación</strong> (drivers, updates, etc.)</li>
+                    <li>Si tenés dudas, consulta nuestras <strong>Preguntas Frecuentes</strong></li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Acceso rápido</h4>
+                     <ul>
+                        <li><a href="requisitos.html">Requisitos</a></li>
+                        <li><a href="usb-booteable.html">USB Booteable</a></li>
+                        <li><a href="instalacion.html">Instalación</a></li>
+                        <li><a href="post-instalacion.html">Post-Instalación</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Recursos oficiales</h4>
+                    <ul>
+                        <li><a href="https://www.microsoft.com/es-ar/software-download/windows11" target="_blank">Descargar Windows</a></li>
+                        <li><a href="https://rufus.ie" target="_blank">Rufus - Crear USB</a></li>
+                        <li><a href="https://support.microsoft.com" target="_blank">Soporte Microsoft</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>⚠️ Advertencia de seguridad</h4>
+                    <p><strong>NUNCA compartas ni uses claves de Windows pirata.</strong> Descargate siempre desde sitios oficiales.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Instala Windows Fácil. Todos los derechos reservados. | Windows es marca de Microsoft.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

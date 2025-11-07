@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post-Instalación - Instala Windows Fácil</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <!-- HEADER CON NAVEGACIÓN -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">💻</span>
+                    <span class="logo-text">Instala Windows Fácil</span>
+                </a>
+                
+                <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menú">
+                <label for="menu-toggle" class="menu-button" aria-label="Botón menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Inicio</a>
+                    <a href="requisitos.html" class="nav-link">Requisitos</a>
+                    <a href="usb-booteable.html" class="nav-link">USB Booteable</a>
+                    <a href="instalacion.html" class="nav-link">Instalación</a>
+                    <a href="post-instalacion.html" class="nav-link">Drivers</a>
+                    <a href="faq.html" class="nav-link">Preguntas</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- BREADCRUMB -->
+    <nav class="breadcrumb" style="padding: var(--space-lg) 0; background-color: var(--color-neutral-light);">
+        <div class="container">
+            <a href="index.html">Inicio</a> / <a href="instalacion.html">Instalación</a> / <span>Post-Instalación</span>
+        </div>
+    </nav>
+
+    <!-- SECCIÓN PRINCIPAL -->
+    <section class="section">
+        <div class="container">
+            <!-- Added progress bar showing step 3/3 -->
+            <div class="progress-label">
+                <span>Progreso de instalación</span>
+                <span>Paso 3/3</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 100%"></div>
+            </div>
+
+            <h1 class="section-title">Paso 3: Después de instalar</h1>
+            <p style="text-align: center; color: var(--color-text-light); font-size: var(--font-size-lg); margin-bottom: var(--space-2xl); max-width: 700px; margin-left: auto; margin-right: auto;">Una vez que Windows está instalado, necesitás hacer algunos pasos más para que todo funcione correctamente.</p>
+            
+            <div class="post-install-grid">
+                <div class="post-install-card">
+                    <h3>🔄 Instala drivers</h3>
+                    <p>Los drivers son programas para que Windows reconozca tu monitor, teclado, tarjeta de video, etc. Bajá los drivers desde el sitio del fabricante de tu PC (Dell, HP, Lenovo, etc.) o de NVIDIA/AMD si tenés tarjeta de video dedicada.</p>
+                </div>
+                
+                <div class="post-install-card">
+                    <h3>⬆️ Actualiza Windows</h3>
+                    <p>Abrí Configuración → Actualización y seguridad → Buscar actualizaciones. Descarga e instala todas. Esto puede tardar un rato.</p>
+                </div>
+                
+                <div class="post-install-card">
+                    <h3>🛡️ Antivirus</h3>
+                    <p>Windows Defender viene incluido (está bastante bien). Si querés otro, podés instalar Avast o AVG (ambos gratuitos). <strong>Nunca descargues antivirus de sitios raros.</strong></p>
+                </div>
+                
+                <div class="post-install-card">
+                    <h3>📱 Programas esenciales</h3>
+                    <p><strong>Chrome</strong> (navegador), <strong>VLC</strong> (ver videos), <strong>7-Zip</strong> (descomprimir), <strong>LibreOffice</strong> (documentos gratis).</p>
+                </div>
+            </div>
+
+            <div class="advice-box">
+                <h3>💾 Checklist final:</h3>
+                <ul>
+                    <li>Actualizó Windows correctamente</li>
+                    <li>Instaló drivers de hardware (GPU, chipset, etc.)</li>
+                    <li>Tiene antivirus activo y protegido</li>
+                    <li>Instaló navegador web (Chrome, Firefox, etc.)</li>
+                    <li>Hizo una nueva copia de seguridad</li>
+                    <li>Verificó que teclado/mouse andan bien</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRÓXIMOS PASOS -->
+    <section class="section section-alt">
+        <div class="container">
+            <div style="text-align: center;">
+                <h2 class="section-title">¡Felicidades! 🎉</h2>
+                <p style="color: var(--color-text-light); margin-bottom: var(--space-xl); font-size: var(--font-size-lg);">¡Ya completaste la instalación de Windows! Si tenés dudas, consulta nuestras preguntas frecuentes.</p>
+                <a href="faq.html" class="btn btn-primary" style="font-size: var(--font-size-lg); padding: var(--space-lg) var(--space-2xl);">Ver Preguntas Frecuentes →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Acceso rápido</h4>
+                     <ul>
+                        <li><a href="requisitos.html">Requisitos</a></li>
+                        <li><a href="usb-booteable.html">USB Booteable</a></li>
+                        <li><a href="instalacion.html">Instalación</a></li>
+                        <li><a href="post-instalacion.html">Post-Instalación</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Recursos oficiales</h4>
+                    <ul>
+                        <li><a href="https://www.microsoft.com/es-ar/software-download/windows11" target="_blank">Descargar Windows</a></li>
+                        <li><a href="https://rufus.ie" target="_blank">Rufus - Crear USB</a></li>
+                        <li><a href="https://support.microsoft.com" target="_blank">Soporte Microsoft</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>⚠️ Advertencia de seguridad</h4>
+                    <p><strong>NUNCA compartas ni uses claves de Windows pirata.</strong> Descargate siempre desde sitios oficiales.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Instala Windows Fácil. Todos los derechos reservados. | Windows es marca de Microsoft.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('menu-toggle').checked = false;
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preguntas Frecuentes - Instala Windows Fácil</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <!-- HEADER CON NAVEGACIÓN -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">💻</span>
+                    <span class="logo-text">Instala Windows Fácil</span>
+                </a>
+                
+                <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menú">
+                <label for="menu-toggle" class="menu-button" aria-label="Botón menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                
+               <nav class="nav">
+                    <a href="index.html" class="nav-link">Inicio</a>
+                    <a href="requisitos.html" class="nav-link">Requisitos</a>
+                    <a href="usb-booteable.html" class="nav-link">USB Booteable</a>
+                    <a href="instalacion.html" class="nav-link">Instalación</a>
+                    <a href="post-instalacion.html" class="nav-link">Drivers</a>
+                    <a href="faq.html" class="nav-link">Preguntas</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- BREADCRUMB -->
+    <nav class="breadcrumb" style="padding: var(--space-lg) 0; background-color: var(--color-neutral-light);">
+        <div class="container">
+            <a href="index.html">Inicio</a> / <span>Preguntas Frecuentes</span>
+        </div>
+    </nav>
+
+    <!-- SECCIÓN PRINCIPAL -->
+    <section class="section">
+        <div class="container">
+            <h1 class="section-title">Preguntas Frecuentes</h1>
+            <p style="text-align: center; color: var(--color-text-light); font-size: var(--font-size-lg); margin-bottom: var(--space-2xl); max-width: 700px; margin-left: auto; margin-right: auto;">Encontrá respuestas a las dudas más comunes sobre la instalación de Windows.</p>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <button class="faq-button" onclick="toggleFAQ(this)">
+                        ¿Necesito licencia para instalar Windows?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No estrictamente, pero es lo recomendado. Podés instalar sin licencia, pero aparecerá una marca de agua. De todas formas, si es para un colegio, probablemente tengan licencias disponibles.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-button" onclick="toggleFAQ(this)">
+                        ¿Cuánto tarda la instalación?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Dependiendo de la velocidad de tu PC y el USB: entre 15 a 40 minutos. Los USB 3.0 (azules) son más rápidos que los 2.0 (negros).</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-button" onclick="toggleFAQ(this)">
+                        ¿Pierdo mis datos si instalo Windows?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p><strong>Sí, si formateás.</strong> Por eso es CRUCIAL hacer backup antes. Si no formateás y instalás en una partición nueva, conservás los datos del otro disco.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-button" onclick="toggleFAQ(this)">
+                        ¿Qué hago si me queda en la pantalla de boot?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Es común. Asegurate de que el USB está bien conectado. Si sigue igual, probá cambiando de puerto USB (pero que sea USB 3.0 si podés).</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-button" onclick="toggleFAQ(this)">
+                        ¿Es ilegal descargar Windows ISO?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No. Descargar el ISO es legal. Lo que es ilegal es usar una licencia falsificada o compartida. Siempre bajá desde el sitio oficial de Microsoft.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-button" onclick="toggleFAQ(this)">
+                        ¿Qué Windows instalo: Home, Pro, Enterprise?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p><strong>Windows 11 Home</strong> es lo más común para estudiantes. Pro es para empresas, Enterprise es corporativo. Home tiene todo lo que necesitás.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Acceso rápido</h4>
+                     <ul>
+                        <li><a href="requisitos.html">Requisitos</a></li>
+                        <li><a href="usb-booteable.html">USB Booteable</a></li>
+                        <li><a href="instalacion.html">Instalación</a></li>
+                        <li><a href="post-instalacion.html">Post-Instalación</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Recursos oficiales</h4>
+                    <ul>
+                        <li><a href="https://www.microsoft.com/es-ar/software-download/windows11" target="_blank">Descargar Windows</a></li>
+                        <li><a href="https://rufus.ie" target="_blank">Rufus - Crear USB</a></li>
+                        <li><a href="https://support.microsoft.com" target="_blank">Soporte Microsoft</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>⚠️ Advertencia de seguridad</h4>
+                    <p><strong>NUNCA compartas ni uses claves de Windows pirata.</strong> Descargate siempre desde sitios oficiales.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Instala Windows Fácil. Todos los derechos reservados. | Windows es marca de Microsoft.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleFAQ(button) {
+            button.classList.toggle('active');
+            const answer = button.nextElementSibling;
+            answer.classList.toggle('active');
+        }
+
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('menu-toggle').checked = false;
+            });
+        });
+    </script>
+</body>
+</html>
